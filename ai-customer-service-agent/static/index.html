@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 智能客服</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="chat-shell">
+      <header class="chat-header">
+        <div>
+          <h1>AI 智能客服</h1>
+          <p>基于 RAG 与 Agent 的客服问答系统</p>
+        </div>
+        <span class="status-dot">在线</span>
+      </header>
+
+      <section id="chatMessages" class="chat-messages">
+        <article class="message assistant">
+          <div class="bubble">
+            您好，我是智能客服。您可以咨询订单、退款、账号或技术问题。
+          </div>
+        </article>
+      </section>
+
+      <section id="metaPanel" class="meta-panel" hidden>
+        <div>
+          <strong>问题分类</strong>
+          <span id="categoryText">-</span>
+        </div>
+        <div>
+          <strong>是否转人工</strong>
+          <span id="humanText">-</span>
+        </div>
+        <div>
+          <strong>缺失信息</strong>
+          <span id="missingText">-</span>
+        </div>
+        <div>
+          <strong>模型模式</strong>
+          <span id="llmText">-</span>
+        </div>
+      </section>
+
+      <form id="chatForm" class="chat-form">
+        <textarea
+          id="questionInput"
+          placeholder="请输入您的问题，例如：我的订单付款后没有显示"
+          rows="2"
+          maxlength="500"
+          required
+        ></textarea>
+        <button type="submit">发送</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
